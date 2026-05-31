@@ -8,7 +8,7 @@ from Pages.ProfilePage import ProfilePage
 
 all_page = AllPageBot()
 
-web_site_link = "https://payment.ivacbd.com/"
+web_site_link = "https://appointment.ivacbd.com/"
 
 all_page.driver.get(web_site_link)
 

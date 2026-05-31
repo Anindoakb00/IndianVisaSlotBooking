@@ -3,73 +3,78 @@ import random
 
 import pyautogui
 
-website = "https://payment.ivacbd.com/"
-CellNumber = "+8801725588360"
+website = "https://appointment.ivacbd.com/"
+CellNumber = "01302795830"
 FullName = "Zrliqi Gibssion"
 EmailAddress = "zrliqi9224@gmail.com"
-PASSWORD = "asdfASDF1234!@#$"
+PASSWORD = "Tushar12@"
 
 time.sleep(4)
 
-# Typing Website
+speed = 4
+
+
 pyautogui.write(website, interval=0.01)
 
 # Press Enter
 pyautogui.press("enter")
 
-print(input("Website Loaded:"))
-time.sleep(4)
+print("Website Loaded:")
+# print(input("Website Loaded:"))
+time.sleep(speed)
 
-# Typing CellNumber
+
+pyautogui.click(x=1258, y=450)
+
+# Press Enter
+pyautogui.press("enter")
+
+print("Close Notice:")
+# print(input("Close Notice:"))
+time.sleep(speed)
+
+
+pyautogui.click(x=1258, y=238)
+
+# Press Enter
+pyautogui.press("enter")
+
+print("Close 2nd Notice:")
+# print(input("Close 2nd Notice:"))
+
+
+pyautogui.click(x=1013, y=715)
+# Press Enter
+pyautogui.press("enter")
+print("Take Appointment:")
+# print(input("Take Appointment:"))
+time.sleep(speed)
+
+pyautogui.click(x=1175, y=491)
 pyautogui.write(CellNumber, interval=0.01)
 
 # Press Enter
+print("Enter Number:")
+# print(input("Enter Number:"))
+time.sleep(speed)
+
 pyautogui.press("tab")
 
-print(input("CellNumber Loaded:"))
-time.sleep(4)
-
-# Typing FullName
-pyautogui.write(FullName, interval=0.01)
-
-# Press Enter
-pyautogui.press("tab")
-
-print(input("FullName Loaded:"))
-time.sleep(4)
-
-# Typing EmailAddress
-pyautogui.write(EmailAddress, interval=0.01)
-
-# Press Enter
-pyautogui.press("tab")
-
-print(input("EmailAddress Loaded:"))
-time.sleep(4)
-
-# Typing PASSWORD
+pyautogui.click(x=1183, y=581)
 pyautogui.write(PASSWORD, interval=0.01)
 
 # Press Enter
-pyautogui.press("tab")
-
-print(input("PASSWORD Loaded:"))
+print("Enter Password:")
+# print(input("Enter Password:"))
 time.sleep(4)
 
-# Typing Conform PASSWORD
+pyautogui.click(x=1378, y=770)
 pyautogui.write(PASSWORD, interval=0.01)
 
 # Press Enter
-pyautogui.press("tab")
-
-print(input("Conform PASSWORD Loaded:"))
+print("Sign In:")
 time.sleep(4)
 
-for i in range(1, 100):  # Loop 5 times
-    print(f"Refresh count: {i}")
-
-    random_number = random.randint(10, 15)
-    print(f"Next Reload Will Take {random_number} Second")
-    time.sleep(random_number)
-    pyautogui.hotkey('ctrl', 'r')
-
+for i in range(10):
+    time.sleep(4)
+    pyautogui.click(x=1378, y=770)

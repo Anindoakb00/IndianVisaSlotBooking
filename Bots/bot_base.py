@@ -22,5 +22,5 @@ chrome_options.add_argument(f"user-data-dir={scriptDirectory}\\userdata")
 class BaseBot:
     def __init__(self):
         # self.driver = webdriver.Chrome("../chromedriver.exe", chrome_options=chrome_options)
-        service = Service(executable_path=r"C:\Users\user\PycharmProjects\ArtistFriend\driver\chromedriver.exe")
+        service = Service(executable_path=r"C:\Users\Tushar\PycharmProjects\IndianVisaSlotBooking\driver\chromedriver.exe")
         self.driver = webdriver.Chrome(service=service, options=chrome_options)
